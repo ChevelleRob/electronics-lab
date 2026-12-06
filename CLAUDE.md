@@ -45,6 +45,11 @@ rules live here.
 - Every page has the icon `<link>`s and the `og:` / `twitter:` meta tags right after `<title>`; tool pages point to `../assets/`. A new tool copies them from an existing tool and sets its own `og:title` (same as `<title>`) and `og:description` (same text as its home-page card).
 - The social image is drawn in `assets/src/social-preview.html` (shared with the sister site; `#el` or `#plc` picks the version) and rendered with `node render.js` run from `assets/src/`. It writes `social-el.png` and `social-plc.png` there: copy this site's one to `assets/social-preview.png` and don't commit the copies left in `assets/src/`. `assets/src` is excluded from the published site.
 
+## More labs (sister sites)
+
+- The home page ends with a **More labs** section (`<section class="labs">`): one card per sister site (currently PLC Lab), linking to its live URL, with that site's icon copied into `assets/labs/<site>.svg`. Sister-site cards have no version number.
+- When a new subject site is added, add its card to **every** site's More labs section (and copy its icon into each `assets/labs/`), with a home-page version bump and CHANGELOG entry on each.
+
 ## Adding a new tool
 
 1. Make a new folder named for the tool, e.g. `ohms-law/`, with the tool in `ohms-law/index.html`. Keep it a single self-contained file.

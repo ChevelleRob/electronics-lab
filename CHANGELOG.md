@@ -5,6 +5,7 @@ Each tool has its own version number, shown in its header bar.
 
 ## Home page (`index.html`)
 
+- **v2.1** New “More labs” section at the bottom with a card linking to PLC Lab
 - **v2.0** Added the Rechargeable Cells card (v1.0)
 - **v1.9** Batteries & Solar card: v1.2; Ohm's Law card: v1.3
 - **v1.8** Batteries & Solar card: v1.1 (mentions 9 V batteries); Ohm's Law card: v1.2
